@@ -1,0 +1,9 @@
+.idea
+.python-version
+
+.env
+__pycache__
+bronze
+gold
+silver
+*.csv
